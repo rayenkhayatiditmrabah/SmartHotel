@@ -8,5 +8,6 @@ coverage/
 .aistudio/
 .DS_Store
 *.log
+*.tsbuildinfo
 .env*
 !.env.example
