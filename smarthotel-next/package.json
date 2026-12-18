@@ -1,0 +1,39 @@
+{
+  "name": "smarthotel-next",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prisma:generate": "prisma generate",
+    "prisma:push": "prisma db push",
+    "prisma:seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.3.1",
+    "@react-email/components": "^0.0.32",
+    "bcryptjs": "^3.0.2",
+    "cloudinary": "^2.5.1",
+    "next": "^16.0.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "resend": "^4.1.2",
+    "stripe": "^17.7.0",
+    "twilio": "^5.5.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "prisma": "^6.3.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.6"
+  }
+}

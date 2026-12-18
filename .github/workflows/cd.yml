@@ -1,0 +1,17 @@
+name: SmartHotel CD
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy React Frontend (Vercel/Netlify)
+        run: echo "Configure VERCEL_TOKEN or NETLIFY_AUTH_TOKEN secret in GitHub repository settings."
+      - name: Deploy Next.js Backend (Docker / Vercel)
+        run: echo "Configure production DATABASE_URL, SESSION_SECRET, RESEND_API_KEY, TWILIO_*, and payment webhook URLs."
